@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111A26;
+
+    border-left: 2px solid #73303C;
+    border-right: 2px solid #73303C;
+
+    margin-right: 100px;
+    margin-left: 100px;
+
+    color: white;
+}
+
+/* HEADER - COMEÇO */
+
+header {
+    margin: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: #73303C;
+    padding: 3%;
+}
+
+h1 {
+    padding-bottom: 5%;
+}
+
+nav {
+    top: 16%;
+    display: flex;
+    gap: 60px;
+}
+
+.linha {
+    text-decoration: none;
+    color: white;
+}
+
+/* HEADER - FINAL */
+
+/* ---------------------------------------------------------*/
+
+/* ARTICLE 1 (SOBRE MIM) - COMEÇO */
+
+#intro {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 1px 50px;
+
+}
+
+#txt {
+    background-color: white;
+    margin-left: 2%;
+    padding: 35px;
+
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-top-right-radius: 50px;
+
+    color: #73303C;
+}
+    
+#fteu {
+    border: 3px solid white;
+    border-radius: 2%;
+}
+
+#quem {
+    font-size: 50px;
+    margin-left: 5%;
+}
