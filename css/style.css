@@ -105,6 +105,14 @@ nav {
     margin-top:150px;
 }
 
+#titulo-fml {
+    font-size: 7rem;
+}
+
+#box-fml {
+    margin-left: 30px;
+}
+
 #boxm {
     display: flex;
     flex-direction: row;
