@@ -185,10 +185,12 @@ footer {
     padding: 30px;
 }
 
-#txt-footer {
+.txt-footer {
     display: flex;
     flex-direction: row;
     gap: 5px;
+    align-items: center;
+    /* text-align: center; */
 }
 
 #txtgit {
