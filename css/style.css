@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400;700&family=Nunito:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Noto+Sans:wght@400;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -6,7 +9,7 @@
 
 body {
     background-color: #111A26;
-    margin: 3%;
+    margin: 5%;
 
     color: #DDC7BC;
 }
@@ -25,11 +28,13 @@ header {
 
 h1 {
     padding-bottom: 3%;
+    font-family: 'Bebas Neue', serif; 
 }
 
 nav {
     display: flex;
     gap: 50px;
+    font-family: 'Nunito', sans-serif;
 }
 
 .linha {
@@ -41,7 +46,7 @@ nav {
 
 /* ---------------------------------------------------------*/
 
-/* ARTICLE 1 (SOBRE MIM) - COMEÇO */
+/* ARTICLE 1 (EU) - COMEÇO */
 
 #eu {
     margin-right: 50px;
@@ -74,6 +79,7 @@ nav {
     border-bottom-right-radius: 50px;
     border-top-right-radius: 50px;
 
+    font-family: 'Nunito', sans-serif;
     color: #73303C;
 }
     
@@ -85,9 +91,10 @@ nav {
 #quem {
     font-size: 50px;
     margin-right: 5%;
+    font-family: 'Bebas Neue', serif; 
 }
 
-/* ARTICLE 1 (SOBRE MIM) - FINAL */
+/* ARTICLE 1 (EU) - FINAL */
 
 /* ------------------------------------------ */
 
@@ -97,8 +104,17 @@ nav {
     margin-top:150px;
 }
 
+.txt-fontg {
+    font-family: 'Noto Sans', sans-serif;
+}
+
 #titulo-fml {
     font-size: 7rem;
+    font-family: 'Bebas Neue', serif; 
+}
+
+.txt-fml {
+    font-family: 'Nunito', sans-serif;
 }
 
 #box-fml {
@@ -119,6 +135,8 @@ nav {
 
 #nome-m {
     color: #ae665f;
+    font-family: 'Oswald', serif;
+    font-size: 2rem;
 }
 
 #boxc {
@@ -132,6 +150,8 @@ nav {
 
 #nome-c {
     color: #6b7d2c;
+    font-family: 'Oswald', serif;
+    font-size: 2rem;
 }
 
 #boxh {
@@ -146,6 +166,8 @@ nav {
 
 #nome-h {
     color: #818181;
+    font-family: 'Oswald', serif;
+    font-size: 2rem;
 }
 
 #boxg {
@@ -159,34 +181,14 @@ nav {
 
 #nome-g {
     color: #a1997d;
+    font-family: 'Oswald', serif;
+    font-size: 2rem;
 }
 
 .alinhar {
     display: flex;
     flex-direction: column;
     justify-content: center;
-}
-
-footer {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    background-color: #DDC7BC;
-    color: #111A26;
-    padding: 30px;
-}
-
-.txt-footer {
-    display: flex;
-    flex-direction: row;
-    gap: 5px;
-    align-items: center;
-    /* text-align: center; */
-}
-
-#txtgit {
-    color: #111A26;
 }
 
 /* ARTICLE 2 (FAMILIA) - COMEÇO */
@@ -203,12 +205,14 @@ footer {
     text-align: center;
     background-color: #73303C;
     padding: 10px;
+    font-family: 'Bebas Neue', serif; 
 }
 
 #gostos-txt {
     display: flex;
     flex-direction: row;
     margin: 2%;
+    font-family: 'Nunito', sans-serif;
 }
 
 .gosto-pad {
@@ -220,14 +224,137 @@ footer {
 
 /* ----------------------------------- */
 
-/* ARTICLE 3 (FUTURO) - COMEÇO */
+/* ARTICLE 4 (FUTURO) - COMEÇO */
 
 #futuro {
     margin: 5%;
-    padding: 20%;
-    background-color: #734939;
+    padding: 5%;
+    background-color: #73303C;
 }
 
 #futuro-titulo {
     text-align: center;
+    padding: 2%;
+    font-family: 'Bebas Neue', serif; 
+}
+
+.txt-futuro {
+    font-family: 'Nunito', sans-serif;
+}
+
+/* ARTICLE 4 (MEUS GOSTOS ) - FIM */
+
+/* ----------------------------------- */
+
+/* FOOTER - COMEÇO */
+
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: #DDC7BC;
+    color: #111A26;
+    font-family: 'Bebas Neue', serif; 
+    padding: 30px;
+}
+
+.txt-footer {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+    font-family: 'Nunito', sans-serif;
+}
+
+#txtgit {
+    color: #111A26;
+}
+
+
+
+/* FOOTER - FIM */
+
+/* ----------------------------------- */
+
+/* BOTOES - COMEÇO */
+
+
+.botoes {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.paw-button {
+    /* position: relative; */
+    width: 90px;
+    height: 90px;
+    background: #DDC7BC;
+    border: none;
+    border-radius: 45% 45% 45% 45% / 60% 60% 40% 40%;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease;
+
+    transform: scale(0.6);
+}
+ 
+.paw-button:hover {
+    background: #DDC7BC;
+    transform: scale(0.7);
+}
+ 
+.paw-button:active {
+    transform: scale(0.75);
+}
+ 
+  /* dedinhos (toe beans) */
+.paw-button::before,
+.paw-button::after,
+.paw-button .toe {
+    content: "";
+    position: absolute;
+    background: inherit;
+    border-radius: 50%;
+}
+ 
+.paw-button::before {
+    width: 26px;
+    height: 32px;
+    top: -20px;
+    left: 8px;
+    transform: rotate(-15deg);
+}
+ 
+.paw-button::after {
+    width: 26px;
+    height: 32px;
+    top: -20px;
+    right: 8px;
+    transform: rotate(15deg);
+}
+ 
+.paw-button .toe {
+    width: 24px;
+    height: 30px;
+}
+ 
+.paw-button .toe.left {
+    top: -30px;
+    left: 24px;
+}
+ 
+.paw-button .toe.right {
+    top: -30px;
+    right: 24px;
+}
+ 
+.label {
+    position: relative;
+    z-index: 2;
+    color: #73303C;
+    font-size: 13px;
+    font-weight: 600;
+    top: 12px;
 }
